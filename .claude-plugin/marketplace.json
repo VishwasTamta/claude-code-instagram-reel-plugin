@@ -1,0 +1,12 @@
+{
+  "name": "reel-reader",
+  "description": "Marketplace for the reel-reader plugin",
+  "owner": { "name": "reel-reader" },
+  "plugins": [
+    {
+      "name": "reel-reader",
+      "source": "./",
+      "description": "Download, read and summarise Instagram reels, including the GitHub repos they show."
+    }
+  ]
+}

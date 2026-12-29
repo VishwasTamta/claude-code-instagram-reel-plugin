@@ -1,0 +1,6 @@
+{
+  "name": "reel-reader",
+  "version": "0.1.0",
+  "description": "Give Claude an Instagram reel link: it downloads the reel, reads the on-screen text, speech and frames, and looks up the GitHub repos shown.",
+  "keywords": ["instagram", "reels", "video", "ocr", "transcription", "github", "mcp"]
+}

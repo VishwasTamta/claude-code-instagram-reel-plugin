@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "reel": {
+      "command": "uv",
+      "args": ["run", "--quiet", "--script", "${CLAUDE_PLUGIN_ROOT}/server/server.py"],
+      "env": {
+        "REEL_COOKIES_FROM_BROWSER": "${REEL_COOKIES_FROM_BROWSER:-}",
+        "REEL_COOKIES_FILE": "${REEL_COOKIES_FILE:-}",
+        "REEL_WHISPER_MODEL": "${REEL_WHISPER_MODEL:-base}",
+        "REEL_CACHE_DIR": "${REEL_CACHE_DIR:-}",
+        "GITHUB_TOKEN": "${GITHUB_TOKEN:-}"
+      }
+    }
+  }
+}
